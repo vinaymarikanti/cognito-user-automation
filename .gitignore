@@ -1,0 +1,10 @@
+node_modules/
+*.audit.jsonl
+# Real pool IDs aren't secret, but keep env-specific config out of the shared repo by default
+cognito-envs.json
+# Never commit input files that may contain temporary passwords
+*users*.csv
+*users*.xlsx
+*-results-*.*
+*-dryrun-*.*
+!examples/users-template.*
