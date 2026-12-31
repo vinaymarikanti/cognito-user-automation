@@ -1,0 +1,37 @@
+{
+  "name": "cognito-user-automation",
+  "version": "1.1.0",
+  "description": "Create AWS Cognito users (single, or bulk from Excel/CSV) with AWS SDK v3 — no console clicking",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "create-user": "node bin/cognito-users.js create",
+    "bulk": "node bin/cognito-users.js bulk"
+  },
+  "keywords": [
+    "aws",
+    "cognito",
+    "automation"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "^3.1181.0",
+    "@aws-sdk/credential-providers": "^3.1181.0",
+    "commander": "^12.1.0",
+    "csv-parse": "^7.0.3",
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "aws-sdk-client-mock": "^4.1.0"
+  },
+  "type": "module",
+  "bin": {
+    "cognito-users": "bin/cognito-users.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
+  }
+}

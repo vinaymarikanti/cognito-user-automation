@@ -1,0 +1,4 @@
+Email,Username,PhoneNumber,EmailVerified,PhoneVerified,Invitation,PasswordMode,TemporaryPassword,UserGroup
+user1@example.com,user1,+919876543210,TRUE,FALSE,SUPPRESS,SET,Temp@12345,Admin
+user2@example.com,user2,,FALSE,FALSE,SEND,GENERATE,,Users
+user3@example.com,,+919876543211,TRUE,TRUE,SUPPRESS,GENERATE,,Users
